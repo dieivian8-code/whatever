@@ -1,0 +1,15 @@
+body{background-color: maroon;
+    color: black;
+    text-align: center;
+    background-image: url(cca20abde1b0024c29513fafcbcd76f5.jpg);
+    background-repeat: no-repeat;
+    background-size: 900px;
+}
+
+img{padding-bottom: 50px;
+    border: double 90px red;
+     border-radius: 50px;
+     width: auto;
+}
+
+
