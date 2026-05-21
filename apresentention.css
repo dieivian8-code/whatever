@@ -1,0 +1,214 @@
+
+
+body {
+
+background-color: #f4f6f9;
+
+color: #333;
+
+line-height: 1.6;
+
+padding-top: 60px; /* Evita que o menu fixo cubra o conteúdo */
+
+}/* Menu de Navegação */.navbar {
+
+background-color: #1d0035;
+
+position: fixed;
+
+top: 0;
+
+width: 100%;
+
+z-index: 1000;
+
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+}.nav-container {
+
+max-width: 800px;
+
+margin: 0 auto;
+
+display: flex;
+
+justify-content: center;
+
+gap: 20px;
+
+padding: 15px;
+
+}.nav-container a {
+
+color: #4e5a667f;
+
+text-decoration: none;
+
+font-weight: 500;
+
+font-size: 0.95rem;
+
+transition: color 0.3s ease;
+
+}.nav-container a:hover {
+
+color: #19168a;
+
+}/* Container de Conteúdo */.container {
+
+max-width: 800px;
+
+margin: 40px auto;
+
+background: #fdfdfd;
+
+padding: 40px;
+
+border-radius: 8px;
+
+box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+}/* Cabeçalho */.main-header {
+
+text-align: center;
+
+margin-bottom: 30px;
+
+}.main-header h1 {
+
+color: #180d8d;
+
+font-size: 2.2rem;
+
+margin-bottom: 10px;
+
+}.main-header p {
+
+color: #727e8e;
+
+font-size: 1.1rem;
+
+}
+
+
+
+hr {
+
+border: 0;
+
+height: 1px;
+
+background: #e2e8f0;
+
+margin-bottom: 30px;
+
+}/* Seções */.section-content {
+
+margin-bottom: 35px;
+
+}.section-content h2 {
+
+color: #180d8d;
+
+font-size: 1.5rem;
+
+margin-bottom: 12px;
+
+border-left: 4px solid #38bdf8;
+
+padding-left: 10px;
+
+}.section-content p {
+
+color: #475569;
+
+text-align: justify;
+
+}/* Lista de Habilidades */.skills-list {
+
+list-style: none;
+
+padding-left: 5px;
+
+}.skills-list li {
+
+margin-bottom: 8px;
+
+color: #475569;
+
+}/* Cartão de Projetos */.project-card {
+
+background: #ffffff;
+
+border: 1px solid #0800ff;
+
+padding: 20px;
+
+border-radius: 6px;
+
+margin-top: 15px;
+
+}.project-card h3 {
+
+color: #1e293b;
+
+font-size: 1.2rem;
+
+margin-bottom: 8px;
+
+}/* Links de Contato */.contact-links {
+
+margin-top: 15px;
+
+}.contact-links p {
+
+margin-bottom: 8px;
+
+}.contact-links a {
+
+color: #0284c7;
+
+text-decoration: none;
+
+font-weight: 500;
+
+}.contact-links a:hover {
+
+text-decoration: underline;
+
+}/* Rodapé */.main-footer {
+
+text-align: center;
+
+padding: 20px;
+
+color: #64748b;
+
+font-size: 0.85rem;
+
+margin-top: 40px;
+
+}/* Responsividade Básica */@media (max-width: 600px) {
+
+.container {
+
+margin: 20px;
+
+padding: 20px;
+
+}
+
+.nav-container {
+
+gap: 12px;
+
+font-size: 0.85rem;
+
+}
+
+} 
+
+
+
+
+
